@@ -1,0 +1,531 @@
+/*  ===== MOBILE styles (reside at the top and are inherited by all devices) ===== */
+/*  ===== See tablet, desktop, and print @media queries at the bottom. */
+
+
+/*   ----- Imports  -----  */
+  /* @import 'node_modules/modern-normalize/modern-normalize.css';  npm install modern-normalize  Resets elements for browser consistency.  https://www.npmjs.com/package/modern-normalize */         
+  /* @import "component1.css";   Component-specific stylesheets, if any.   */
+  /* @import url(//fonts.googleapis.com/css?family=Font+Name); Add fonts from a hosted services like Google Fonts.   */
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');                   /* text-weight font */
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap'); /* heading font */
+
+/*   ----- Variables  -----  */
+:root {
+    --rain-cloud:#21387E;
+    --off-white:#C3CAC2D4;
+    --sky-blue:#72B5EC;
+    --evening-sky:#3868C8;
+    --off-black:#07080D;
+    /*--custom-embellishment-name:;*/
+  }
+  
+  /*  ----- Viewport ----- elements inherited by all remaining elements ----- */
+  body {       /* Can alternatively define in html {}. */
+    background-color: var(--off-white);
+    background-image: url(/src/assets/dusk-seaside-background.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: top left;
+    background-repeat: no-repeat;
+    color:var(--off-black);
+    font-family: "Montserrat", serif; /* Define with at least one font name and its related generic family name.*/
+    margin:0 auto;
+    padding:5%;
+    min-width: 750px;
+    max-width:1220px;
+  }
+  
+  /*  ----- Page layout blocks -----  */
+  
+  header {
+    background-color: var(--sky-blue);
+    color: var(--rain-cloud);
+    text-align: center;
+    margin: 2% auto 0;
+    padding: 0.25%;
+    border-bottom: 2px solid var(--off-black);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+  }
+
+  header i {
+    padding: 0 3%;
+  }
+
+  main {
+    background-color: var(--off-white);
+    color: var(--off-black);
+    margin: 0 auto;
+    padding: 0 4% 1%;
+    border-top: 2px solid var(--off-black);
+    border-bottom: 2px solid var(--off-black);
+
+  }
+  
+  section
+  {
+  color: var(--off-black);
+  }
+  article {
+    color: var(--off-black);
+  }
+  /*
+    #topic1 {}
+    #topic2 {}
+  div {
+
+  }
+  */
+
+  div.clicker {
+    display: flex;
+    flex-flow: row wrap;
+    font-variant-numeric: tabular-nums;
+    margin: -10px;
+  }
+
+  /*
+  aside {}
+  */
+  footer {
+    background-color: var(--off-black);
+    color: var(--off-white);
+    margin: 0 auto;
+    padding: 1% 4%;
+    border-bottom: 2px solid var(--off-black);
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+  }
+  
+  
+  /* ----- Anchors ----- Text links */
+  /*
+  a {}
+  
+  a:link {}
+  a:hover {}
+  a:active {}
+  a:visited {}
+  */
+
+  /*  ----- Navigation ----- Override text links for navigation only.  */
+  nav {
+    background-color: var(--off-white);
+    padding: 1.5% 0;
+    text-align: center;
+    display:flex;
+    flex-flow:row wrap;
+    justify-content: center;
+  }
+  nav.local {
+    background-color: transparent;
+    text-align: center;
+  }
+  nav a {
+    background-color: var(--off-black);
+    color: var(--off-white);
+    padding: 1.5%;
+    border: 2px solid var(--off-black);
+    border-radius: 5px;
+    margin: 0.5%;
+    text-decoration: none;
+  }
+  nav a:hover {
+    background-color: var(--evening-sky);
+    color: var(--off-white);
+    padding: 1.5%;
+    border: 2px solid var(--evening-sky);
+    border-radius: 5px;
+    margin: 0.5%;
+    text-decoration: none;
+  }
+  nav a:active {
+    background-color: var(--sky-blue);
+    color: var(--off-white);
+    padding: 1.5%;
+    border: 2px solid var(--sky-blue);
+    border-radius: 5px;
+    margin: 0.5%;
+    text-decoration: none;
+  }
+  nav.local a {
+    background-color: var(--rain-cloud);
+    border: 2px solid var(--rain-cloud);
+  }
+  nav.local a:hover {
+    background-color: var(--evening-sky);
+    border: 2px solid var(--evening-sky);
+  }
+  nav.local a:active {
+    background-color: var(--sky-blue);
+    border: 2px solid var(--sky-blue);
+  }
+  nav.addSong {
+    justify-content: left;
+  }
+
+  
+  /*  -----  Typography  ----- */
+  
+  p {
+    line-height: 1.5;
+  }
+
+  p.clicker {
+    margin: 0 auto;
+    color: var(--off-black);
+  }
+
+  i.quantity {
+    padding: 15px;
+    color: var(--off-black);
+  }
+
+  /*
+  br {}
+  */
+
+  ol, ul, dl {
+    line-height: 1.5;
+  }
+  
+  li {
+    line-height: 1.5;
+  }
+  
+  dt {
+    line-height: 1.5;
+  }
+  
+  dd {
+    line-height: 1.5;
+  }
+
+  h1, h2, h3, h4, h5, h6 {font-family: "Bebas Neue", serif;} 
+  
+  h1 {
+    font-size: 52px;
+  }
+  h2 {
+    font-size: 40px;
+    text-align: center;
+  }
+  h3 {
+    font-size: 32px;
+  }
+  
+  /*
+  h4 {}
+  h5 {}
+  h6 {}
+  abbr {}
+  acronym {}
+  address {}
+  blockquote {}
+    q {}
+    cite {}
+  em {}
+  hr {}
+  mark {}
+  s {}
+  span {}
+  strong {}
+  sub {}
+  sup {}
+  time {}
+  */
+  
+  /*  ----- Coding or instructional typography ----- */
+  /*
+  pre {}
+  code {}
+  kbd {}
+  samp {}
+  var {}
+  del {} 
+  ins {}
+  */
+  
+  /*  ----- Table ----- */
+  
+  table {
+    border-collapse: collapse;
+    margin: 0 auto;
+  }
+
+  caption {
+    font-weight: bold;
+    padding: 0 0 1%;
+    color:var(--off-black);
+  }
+  thead {
+    background-color: var(--off-white);
+    color: var(--off-black);
+    height: 40px;
+  }
+  tbody {
+    background-color: var(--off-white);
+    color: var(--off-black);
+  }
+  /*
+  tfoot {}
+  */
+  tr {
+    background-color: var(--off-white);
+    border: 2px solid var(--rain-cloud);
+    color:var(--off-black);
+  }
+  /*
+    tr:nth-child(even) {}
+    */
+  th {
+    background-color: var(--off-white);
+    border: 2px solid var(--rain-cloud);
+    padding: 0 1% 0;
+    color: var(--off-black);
+  }
+
+  td {
+    background-color: var(--off-white);
+    width:200px;
+    border: 2px solid var(--rain-cloud);
+    padding: 1.4%;
+    color: var(--off-black);
+  }
+  
+  td:nth-child(3) {
+    text-align: right;
+  }
+  
+  td:nth-child(5) {
+    margin: 0 auto;
+  }
+
+  /*
+  colgroup {}
+  data {}
+  datalist {}
+  */
+  
+  
+  /*  ----- Form ----- */
+  
+  /*
+  form {}
+  */
+  fieldset{
+    color: var(--off-black);
+    background-color: transparent;
+    margin: 1%;
+    padding: 2%;
+    border: 2px solid var(--rain-cloud);
+    border-radius: 5px;;
+    min-width: 520px;
+  }
+  legend {
+    color: var(--off-white);
+    background-color: var(--rain-cloud);
+    margin: 0;
+    padding: 1%;
+    border-radius: 5px;;
+
+  }
+  label {
+    display:block;
+    color: var(--off-black);
+    background-color: transparent;
+    margin: 0;
+    padding: 5px;
+  }
+  button {
+    font-family: inherit;
+    font-size: 18px;
+    color: var(--off-white);
+    background-color: var(--rain-cloud);
+    border: 2px solid var(--rain-cloud);
+    border-radius: 5px;
+    padding: 1%;
+    margin: 2% 0 0;
+  }
+
+  button.counter {
+    font-family: inherit;
+      font-size: 18px;
+      color: var(--off-black);
+      background-color: var(--off-white);
+      width: 20px;
+      border: transparent;
+  }
+
+  input {
+    min-width: 80%;
+    max-width: 100%;
+    font-family: inherit;
+    color: var(--off-black);
+    background-color: var(--off-white);
+    border: 2px solid var(--evening-sky);
+    border-radius: 5px;
+    padding: 1.25%;
+    margin: 0.5%;
+
+  }
+  select {
+    font-family: inherit;
+    color: var(--off-black);
+    background-color: var(--off-white);
+    border: 2px solid var(--evening-sky);
+    border-radius: 5px;
+    padding: 1.25%;
+    margin: 1% 0.5% 0.5%;
+  }
+  /*
+  optgroup {}
+  option {}
+  */
+  textarea {
+    display:block;
+    font-family: inherit;
+    color: var(--off-black);
+    margin: 1% 0 0;
+    background-color: var(--off-white);
+    border: 2px solid var(--evening-sky);
+    border-radius: 5px;
+    width: 500px;
+    height: 200px;
+  }
+  /*
+  output {}
+  meter {}
+  progress {}
+  */
+  
+  
+  /* ----- Media ----- */
+  /*
+  figure {}
+    figcaption {}
+    figure img {}
+    */
+  .gallery {
+    display:flex;
+    flex-flow:row wrap;
+    margin: 0;
+    padding: 0;
+  }
+  .gallery figure {
+    /* display flex defined above in .gallery */
+    background-color: var(--off-white);
+    width: 500px;
+    color: var(--off-black);
+    margin: 5px;
+    padding: 2%;
+    border: 2px solid var(--rain-cloud);
+    border-radius: 5px;
+  }
+  .gallery img {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border-radius: 5px;
+  }
+  .gallery figcaption {
+    /* display flex defined above in .gallery */
+    margin: 0;
+    padding: 0 0 1%;
+    color: var(--off-black);
+  }
+  /*
+  svg {}
+  picture {}
+    source {}
+  iframe {}
+  video {}
+  audio {}
+  embed {}
+  object {}
+  */
+
+  .tableIcon {
+    font-size: 150%;
+  }
+  
+  /*  ----- Classes for alignment, positioning, widths, grids, embellishments, and animation -----  */
+  /*
+  .gallery {}
+  
+  .floatright {}
+  .floatleft {}
+  .center-middle {}
+  
+  .ten {}
+  .twenty {}
+  .thirty {}
+  .forty {}
+  .fifty {}
+  .sixty {}
+  .seventy {}
+  .eighty {}
+  
+  .radius {}
+  .circle {}
+  .boxshadow {}
+  .tshadow {} 
+  .gradient {}
+  .shape {}
+  */
+
+  @keyframes App-logo {}
+  
+  /*   ===== TABLET  media query overrides mobile styles ===== */
+  @media all and (min-width: 600px) {}
+  
+  /*   ===== DESKTOP  media query overrides mobile and tablet styles ===== */
+  @media all and (min-width: 1080px) {}
+  
+  /*   ===== PRINT  media query overrides previous styles =====  */
+  @media print {}
+  
+
+/* CSS for original Vite+React install (disabled) */
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
