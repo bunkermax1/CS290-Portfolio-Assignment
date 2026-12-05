@@ -1,4 +1,4 @@
-An interactive website I made in CS290 at Oregon State University as my portfolio assignment. All code was either handwritten by me or based on templates and concepts provided in OSU's CS290.
+An interactive website I created at Oregon State University as a portfolio assignment. All code was either handwritten by me or based on templates and concepts provided by OSU's CS290.
 
 This website is a full-stack application that uses React for the frontend, Vite for building the website, React Router for navigation between pages, Node.js and Express for the backend, and MongoDB and Mongoose for the songs database.
 
